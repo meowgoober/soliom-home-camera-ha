@@ -14,7 +14,7 @@ Reverse engineered plugin of the Soliom Home app to add Soliom Home cameras to H
 
 ## installation for the normal users
 
-**HACS (recommended):** HACS > Integrations > ⋮ > Custom repositories, add `https://github.com/meowgoober/soliom-home-camera-ha` as type *Integration*, install **Soliom Home**, restart Home Assistant.
+**HACS (recommended):** HACS > Integrations > ⋮ > Search soliom home, click on the first one and install > restart Home Assistant.
 
 **Manual:** copy `custom_components/soliom_home` into your HA `config/custom_components/` folder and restart.
 
